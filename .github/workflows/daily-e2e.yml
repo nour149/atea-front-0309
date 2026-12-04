@@ -2,7 +2,7 @@ name: Daily Live E2E Check
 
 on:
   schedule:
-    - cron: '0 7 * * *' # Runs every day at 07:00 UTC (08:00 Tunisia time)
+    - cron: '27 7 * * *'
   workflow_dispatch:    # Lets you click "Run workflow" manually in GitHub Actions anytime
 
 jobs:
